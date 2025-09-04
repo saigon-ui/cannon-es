@@ -62,3 +62,34 @@ import * as CANNON from 'cannon-es'
   - https://github.com/TheRohans/dapao/issues?q=is%3Aissue
   - https://github.com/swift502/Sketchbook/commits/master/src/lib/cannon/cannon.js
   - https://github.com/schteppe/cannon.js/pulls
+
+### Features
+* Rigid body dynamics
+* Discrete collision detection
+* Contacts, friction and restitution
+* Constraints
+   * PointToPoint (a.k.a. ball/socket joint)
+   * Distance
+   * Hinge (with optional motor)
+   * Lock
+   * ConeTwist
+* Gauss-Seidel constraint solver and an island split algorithm
+* Collision filters
+* Body sleeping
+* Experimental SPH / fluid support
+* Various shapes and collision algorithms (see table below)
+
+|             | Sphere  | Plane  | Box       | Cylinder  | Capsule | Cone     | Particle | Heightfield | Trimesh | 
+|:-----------:|:-------:|:------:|:---------:|:---------:|:-------:|:--------:|:--------:|:-----:|:-----:|
+| Sphere      | Yes     | Yes    | Yes       | Yes       | Yes     | Yes      | Yes      | Yes   | Yes   |
+| Plane       | -       | -      | Yes       | Yes       | Yes     | Yes      | Yes      | -     | -     |
+| Box         | -       | -      | Yes       | Yes       | Yes     | Yes      | Yes      | Yes   | Yes   |
+| Cylinder    | -       | -      | -         | Yes       | Yes     | Yes      | Yes      | Yes   | Yes   |
+| Capsule     | -       | -      | -         | -         | Yes     | Yes      | Yes      | Yes   | Yes   |
+| Cone        | -       | -      | -         | -         | -       | Yes      | Yes      | Yes   | Yes   |
+| Particle    | -       | -      | -         | -         | -       | -        | Yes      | Yes   | Yes   |
+
+### Features (2025)
+* BVHTrimesh (Static Mesh) - Adding Bound Volume Hierachy (BVH) data structure to Trimesh (replacement for Octree).
+* DbvtBroadphase - Implementation of the Dynamic Bounding Volume Tree (DBVT) for broadphase collision pair filtering.
+* GJK + EPA algorithm for general convex shape intersection
